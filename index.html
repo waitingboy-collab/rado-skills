@@ -68,6 +68,11 @@ a{color:inherit}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;z-index:200}
 .skip:focus{left:8px}
 
+/* типографска полировка: симетрични заглавия, без самотни думи в дългите параграфи
+   (нарочно не включва .draft и зачеркнатите текстове, за да не се разместят SVG зачертаванията) */
+h1,h2,h3,h4{text-wrap:balance}
+.role,.head p,.stage p{text-wrap:pretty}
+
 /* гласове */
 .ai{font-family:var(--f-mono);color:var(--machine)}
 .hand{font-family:var(--f-hand);color:var(--pen);font-weight:700;line-height:1.08}
